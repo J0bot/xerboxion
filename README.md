@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/1178322335.svg)](https://doi.org/10.5281/zenodo.21281359)
+
+
 # Xerboxion
 
 > Créer le monde dans lequel on veut vivre.

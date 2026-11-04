@@ -17,7 +17,9 @@
 - [Standards](./standards/) construction des standarts avec la communauté 
 - [Docs](./docs/) documentation technique (à venir)
 - [Ploxions](./ploxions/) liste/propositions de ploxions (à venir)
+- Le jeu du xerboxion : [xerboxion.org](https://xerboxion.org)
 
 ## Contribuer
 - Discord : [lien](https://discord.gg/HQebyWn5tR)  
 - HEIG-VD : viens me voir au chillout
+- Le labo : [labo.j0bot.ch](https://labo.j0bot.ch)

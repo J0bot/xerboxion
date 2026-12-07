@@ -1,0 +1,12 @@
+[submodule "cubion"]
+	path = cubion
+	url = https://github.com/J0bot/cubion.git
+[submodule "xion"]
+	path = xion
+	url = https://github.com/J0bot/xion.git
+[submodule "boxion"]
+	path = boxion
+	url = https://github.com/J0bot/boxion.git
+[submodule "xb"]
+	path = xb
+	url = https://github.com/J0bot/xerboxion-builds.git

@@ -10,3 +10,9 @@
 [submodule "xb"]
 	path = xb
 	url = https://github.com/J0bot/xerboxion-builds.git
+[submodule "bion"]
+	path = bion
+	url = https://github.com/J0bot/bion.git
+[submodule "ploxion"]
+	path = ploxion
+	url = https://github.com/J0bot/ploxion.git

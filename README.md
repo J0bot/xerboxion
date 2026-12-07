@@ -25,6 +25,7 @@ Le xerboxion est fait de briques ; chacune a son dépôt, ses specs et sa licenc
 | [bion](./bion) | [J0bot/bion](https://github.com/J0bot/bion) | le bloc : son manifeste, ses entrées et sorties, son glyphe |
 | [ploxion](./ploxion) | [J0bot/ploxion](https://github.com/J0bot/ploxion) | le service : le paquet, le wasm, le bus, le hotplug |
 | [xb](./xb) | [J0bot/xerboxion-builds](https://github.com/J0bot/xerboxion-builds) | xb et xb labo : les releases |
+| [xeroction](./xeroction) | | devenir le xeroction de ton xerboxion, selon ta machine (Windows, Linux, Raspberry Pi, macOS, ESP, Arduino…) |
 | [xerion](./xerion) | | la personne : son glyphe, ses tsoins, ses niveaux de partage |
 | [wiki](./wiki) | [labo.j0bot.ch/wiki](https://labo.j0bot.ch/wiki) | la définition de chaque mot du système |
 
